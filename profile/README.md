@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://vernacula-italiae.github.io/logo/wordmark-dark.svg">
-  <img src="https://vernacula-italiae.github.io/logo/wordmark.svg" alt="Vernacula Italiæ" width="320">
+  <img src="https://vernacula-italiae.github.io/logo/wordmark.svg" alt="Vernacvla Italiæ" width="320">
 </picture>
 
 *the native tongues of Italy*
 
-`Vernacula Italiæ` is an open organization that preserves and promotes, in Italy and abroad,
+`Vernacvla Italiæ` is an open organization that preserves and promotes, in Italy and abroad,
 the regional languages and dialects of Italian culture: it collects texts written in each
 variety together with their translation, and trains on them neural translators between each
 variety, Italian and English, which are released openly with their data.
@@ -18,6 +18,6 @@ variety, Italian and English, which are released openly with their data.
 
 - 🌐 **Translators online (start here):** [vernacula-italiae.github.io](https://vernacula-italiae.github.io)
 - 🍋 **Sicilian translator:** [SicilianNMT](https://github.com/vernacula-italiae/SicilianNMT) · [paper](https://arxiv.org/abs/2610.30374) · [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl)
-- 🧩 **Pipeline for the other varieties:** [vernacula](https://github.com/vernacula-italiae/vernacula) (Ligurian, Ladin, Lombard, Piedmontese, ...)
+- 🧩 **Pipeline for the other varieties:** [vernacula](https://github.com/vernacula-italiae/vernacula) (Ligurian, Ladin, Lombard, Piedmontese, etc.)
 - 🤗 **Models and data:** [huggingface.co/vernacula-italiae](https://huggingface.co/vernacula-italiae)
 - 👥 **People:** [Donato Meoli](https://dmeoli.github.io) · [Eryk Wdowiak](https://www.wdowiak.me)
