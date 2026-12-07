@@ -1,4 +1,4 @@
-# Vernacula Italiae
+# Vernacula Italiæ
 
 *the native tongues of Italy*
 
