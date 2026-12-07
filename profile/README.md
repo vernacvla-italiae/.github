@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://vernacula-italiae.github.io/logo/wordmark-dark.svg">
-  <img src="https://vernacula-italiae.github.io/logo/wordmark.svg" alt="Vernacvla Italiæ" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="https://vernacvla-italiae.github.io/logo/wordmark-dark.svg">
+  <img src="https://vernacvla-italiae.github.io/logo/wordmark.svg" alt="Vernacvla Italiæ" width="320">
 </picture>
 
 *the native tongues of Italy*
@@ -16,8 +16,8 @@ variety, Italian and English, which are released openly with their data.
 
 ## Quick links
 
-- 🌐 **Translators online (start here):** [vernacula-italiae.github.io](https://vernacula-italiae.github.io)
-- 🍋 **Sicilian translator:** [SicilianNMT](https://github.com/vernacula-italiae/SicilianNMT) · [paper](https://arxiv.org/abs/2610.30374) · [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl)
-- 🧩 **Pipeline for the other varieties:** [vernacula](https://github.com/vernacula-italiae/vernacula) (Ligurian, Ladin, Lombard, Piedmontese, etc.)
-- 🤗 **Models and data:** [huggingface.co/vernacula-italiae](https://huggingface.co/vernacula-italiae)
+- 🌐 **Translators online (start here):** [vernacvla-italiae.github.io](https://vernacvla-italiae.github.io)
+- 🍋 **Sicilian translator:** [SicilianNMT](https://github.com/vernacvla-italiae/SicilianNMT) · [paper](https://arxiv.org/abs/2610.30374) · [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl)
+- 🧩 **Pipeline for the other varieties:** [vernacvla](https://github.com/vernacvla-italiae/vernacvla) (Ligurian, Ladin, Lombard, Piedmontese, etc.)
+- 🤗 **Models and data:** [huggingface.co/vernacvla-italiae](https://huggingface.co/vernacvla-italiae)
 - 👥 **People:** [Donato Meoli](https://dmeoli.github.io) · [Eryk Wdowiak](https://www.wdowiak.me)
