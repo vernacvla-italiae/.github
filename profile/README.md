@@ -1,4 +1,7 @@
-# Vernacula Italiæ
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://vernacula-italiae.github.io/logo/wordmark-dark.svg">
+  <img src="https://vernacula-italiae.github.io/logo/wordmark.svg" alt="Vernacula Italiæ" width="320">
+</picture>
 
 *the native tongues of Italy*
 
