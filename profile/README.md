@@ -19,4 +19,5 @@ variety, Italian and English, which are released openly with their data.
 - 🌐 **Translators online (start here):** [vernacula-italiae.github.io](https://vernacula-italiae.github.io)
 - 🍋 **Sicilian translator:** [SicilianNMT](https://github.com/vernacula-italiae/SicilianNMT) · [paper](https://arxiv.org/abs/2610.30374) · [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl)
 - 🧩 **Pipeline for the other varieties:** [vernacula](https://github.com/vernacula-italiae/vernacula) (Ligurian, Ladin, Lombard, Piedmontese, ...)
+- 🤗 **Models and data:** [huggingface.co/vernacula-italiae](https://huggingface.co/vernacula-italiae)
 - 👥 **People:** [Donato Meoli](https://dmeoli.github.io) · [Eryk Wdowiak](https://www.wdowiak.me)
