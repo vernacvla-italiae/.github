@@ -5,7 +5,7 @@
 
 *the native tongues of Italy*
 
-`Vernacvla Italiæ` is an open organization that preserves and promotes, in Italy and abroad,
+`Vernacvla Italiæ` is an open organization that preserves and promotes
 the regional languages and dialects of Italian culture: it collects texts written in each
 variety together with their translation, and trains on them neural translators between each
 variety, Italian and English, which are released openly with their data.
