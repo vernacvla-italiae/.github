@@ -20,4 +20,5 @@ variety, Italian and English, which are released openly with their data.
 - 🍋 **Sicilian translator:** [SicilianNMT](https://github.com/vernacvla-italiae/SicilianNMT) · [paper](https://arxiv.org/abs/2610.30374) · [Napizia Translate](https://translate.napizia.com/cgi-bin/nllb-sicula.pl)
 - 🧩 **Pipeline for the other varieties:** [vernacvla](https://github.com/vernacvla-italiae/vernacvla) (Ligurian, Ladin, Lombard, Piedmontese, etc.)
 - 🤗 **Models and data:** [huggingface.co/vernacvla-italiae](https://huggingface.co/vernacvla-italiae)
+- 💜 **Support the project:** [GitHub Sponsors](https://github.com/sponsors/vernacvla-italiae) (volunteers, and a paid server for the translator)
 - 👥 **People:** [Donato Meoli](https://dmeoli.github.io) · [Eryk Wdowiak](https://www.wdowiak.me)
