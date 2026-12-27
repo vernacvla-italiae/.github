@@ -11,7 +11,7 @@ variety together with their translation, and trains on them neural translators b
 variety, Italian and English, which are released openly with their data.
 
 > ✉️ If you hold texts in a regional language or dialect of Italy with their translation
-> (books, magazines, theatre, proverbs), write to **donato.meoli@outlook.com**: every source
+> (books, magazines, theatre, proverbs), write to **vernacvla-italiae@googlegroups.com**: every source
 > is credited in the data and in the models.
 
 ## Quick links
